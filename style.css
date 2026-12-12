@@ -1,0 +1,39 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+main {
+    flex-grow: 1;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;;
+    border-radius: 25px;
+    border: 2px solid rgba(0, 0, 0, 0.65);
+    box-shadow: 8px 5px 5px rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    height: 50vh;
+    width: 40vh;
+}
+
+.allFilters {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.priceRange {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 30px;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+}
