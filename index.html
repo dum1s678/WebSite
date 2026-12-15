@@ -1,78 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-    <title>Document</title>
+    <title>Видеокарты</title>
 </head>
 
 <body>
-
-    <aside>
-        <div class="allFilters">
-            <div>
-                <input type="checkbox" id="category1">
-                <label for="category1">Категория 1</label>
-            </div>
-            <div>
-                <input type="checkbox" id="category2">
-                <label for="category2">Категория 2</label>
-            </div>
-            <div>
-                <input type="checkbox" id="category3">
-                <label for="category3">Категория 3</label>
-            </div>
-            <div class="priceRange">
-                <input type="number" class="priceFrom" placeholder="ОТ">
-                <input type="number" class="priceTo" placeholder="ДО">
-            </div>
-        </div>
-    </aside>
-
     <main>
-        <div class="search">
-            <input type="text" placeholder="Поиск...">
-        </div>
-        <div class="firstLine">
-            <div class="firstLine__left">
-                <img src="" alt="">
-                <p></p>
-                <p></p>
-            </div>
-            <div class="firstLine__center">
-                <img src="" alt="">
-                <p></p>
-                <p></p>
-            </div>
-            <div class="firstLine__right">
-                <img src="" alt="">
-                <p></p>
-                <p></p>
-            </div>
-        </div>
-        <div class="secondLine">
-            <div class="secondLine__left">
-                <img src="" alt="">
-                <p></p>
-                <p></p>
-            </div>
-            <div class="secondLine__center">
-                <img src="" alt="">
-                <p></p>
-                <p></p>
-            </div>
-            <div class="secondLine__right">
-                <img src="" alt="">
-                <p></p>
-                <p></p>
-            </div>
-        </div>
-    </main>
+        <div class="allContent">
+            <aside class="allFilters">
+                <div>
+                    <input type="checkbox" id="category1">
+                    <label for="category1">Категория 1</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="category2">
+                    <label for="category2">Категория 2</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="category3">
+                    <label for="category3">Категория 3</label>
+                </div>
+                <div class="priceRange">
+                    <input type="number" class="priceFrom" placeholder="ОТ">
+                    <input type="number" class="priceTo" placeholder="ДО">
+                </div>
+            </aside>
 
-</body>
+            <div class="search">
+                <input type="text" placeholder="Поиск..." class="search__string">
+            </div>
 
-</html>
+            <div class="cards">
+                <div class="firstLine">
+                    <div class="firstLine__left">
+                        <img src="" alt="Товар 1" class="firstLine__leftimg">
+                        <p>Видеокарта: NVIDIA 3060</p>
+                        <p>Цена: 30000 руб.</p>
+                    </div>
+                    <div class="firstLine__center">
+                        <img src="" alt="Товар 2" class="firstLine__centerimg">
+                        <p>Видеокарта: NVIDIA 3060 TI</p>
+                        <p>Цена: 33000 руб.</p>
+                    </div>
+                    <div class="firstLine__right">
+                        <img src="" alt="Товар 3" class="firstLine__rightimg">
+                        <p>Видеокарта: 3070</p>
+                        <p>Цена: 36000 руб.</p>
+                    </div>
+                </div>
+                <div class="secondLine">
+                    <div class="secondLine__left">
+                        <img src="" alt="Товар 4" class="secondLine__leftimg">
+                        <p>Видеокарта: 3070 TI</p>
+                        <p>Цена: 42000 руб.</p>
+                    </div>
+                    <div class="secondLine__center">
+                        <img src="" alt="Товар 5" class="secondLine__centerimg">
+                        <p>Видеокарта: 3080</p>
+                        <p>Цена: 50000 руб.</p>
+                    </div>
+                    <div class="secondLine__right">
+                        <img src="" alt="Товар 6" class="secondLine_rightimg">
+                        <p>Видеокарта: 3090</p>
+                        <p>Цена: 150000 руб.</p>
+                    </div>
+                </div>
