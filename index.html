@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>Видеокарты</title>
 </head>
 
@@ -14,15 +15,15 @@
             <aside class="allFilters">
                 <div>
                     <input type="checkbox" id="category1">
-                    <label for="category1">Категория 1</label>
+                    <label for="category1">Серия 60 (3060 / 3060Ti)</label>
                 </div>
                 <div>
                     <input type="checkbox" id="category2">
-                    <label for="category2">Категория 2</label>
+                    <label for="category2">Серия 70 (3070 / 3070Ti)</label>
                 </div>
                 <div>
                     <input type="checkbox" id="category3">
-                    <label for="category3">Категория 3</label>
+                    <label for="category3">Флагманы (3080 / 3090)</label>
                 </div>
                 <div class="priceRange">
                     <input type="number" class="priceFrom" id="priceFrom" placeholder="ОТ">
@@ -30,9 +31,15 @@
                 </div>
             </aside>
 
-            <div class="search">
-                <input type="text" placeholder="Поиск..." class="search__string" id="search">
+            <div class="centerColumn">
+                <div class="search">
+                    <input type="text" placeholder="Поиск..." class="search__string" id="search">
+                </div>
+
+                <ul class="listCards" id="listCards"></ul>
             </div>
-            <ul class="listCards"></ul>
+        </div>
     </main>
 </body>
+
+</html>
